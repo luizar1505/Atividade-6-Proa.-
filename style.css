@@ -1,0 +1,118 @@
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bdd1e4;
+    color: #172554;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #172554;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+/* Cartões das seções */
+.card {
+    background-color: #EDE9FE;
+    border: 2px solid #A78BFA;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+/* Espaçamento dos textos */
+p {
+    line-height: 1.6;
+}
+
+/* Lista de informações */
+ol {
+    line-height: 2;
+}
+
+/* Links */
+a {
+    color: #172554;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+a:hover {
+    color: #A78BFA;
+    text-decoration: underline;
+}
+
+/* Seção Meus objetivos */
+.objetivos {
+    background-color: #DBEAFE;
+    border: 2px solid #172554;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Botão de contato */
+#botao-contato {
+    background-color: #172554;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: 2px solid #A78BFA;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+#botao-contato:hover {
+    background-color: #A78BFA;
+    color: #172554;
+    transform: scale(1.05);
+}
+/* Calculadora de média */
+
+#nota1,
+#nota2 {
+    padding: 10px;
+    border: 2px solid #A78BFA;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 200px;
+    max-width: 90%;
+}
+
+#calcular {
+    background-color: #172554;
+    color: white;
+    padding: 12px 25px;
+    border: 2px solid #A78BFA;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#calcular:hover {
+    background-color: #A78BFA;
+    color: #172554;
+}
+
+#resultado {
+    font-weight: bold;
+    margin-top: 15px;
+}
